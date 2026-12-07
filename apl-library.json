@@ -2,7 +2,7 @@
   "name": "pyworxcloud",
   "package": "pyworxcloud",
   "version": "1.0.0",
-  "title": "مكتبة pyworxcloud — مكتبة pyworxcloud للغة APL للغة APL",
+  "title": "مكتبة pyworxcloud للغة APL",
   "description": "مكتبة pyworxcloud للغة APL. كلمات عربية للغة APL تلف حزمة pyworxcloud.",
   "entry": "pyworxcloud_funcs.py",
   "license": "PSF-2.0",
